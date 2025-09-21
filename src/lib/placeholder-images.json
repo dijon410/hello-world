@@ -1,0 +1,47 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-students",
+      "description": "Stack of books on a table in a library",
+      "imageUrl": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=2070&auto=format&fit=crop",
+      "imageHint": "books library"
+    },
+     {
+      "id": "person-1",
+      "description": "A person smiling",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1887&auto=format&fit=crop",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "textbook-1",
+      "description": "Cover of a generic textbook",
+      "imageUrl": "https://picsum.photos/seed/genericbook/300/400",
+      "imageHint": "book cover"
+    },
+    {
+      "id": "textbook-2",
+      "description": "Cover of a physics textbook",
+      "imageUrl": "https://picsum.photos/seed/physbook/300/400",
+      "imageHint": "book cover"
+    },
+    {
+      "id": "textbook-3",
+      "description": "Cover of a chemistry textbook",
+      "imageUrl": "https://picsum.photos/seed/chembook/300/400",
+      "imageHint": "book cover"
+    },
+    {
+      "id": "textbook-4",
+      "description": "Cover of an engineering textbook",
+      "imageUrl": "https://picsum.photos/seed/engrbook/300/400",
+      "imageHint": "book cover"
+    },
+    {
+      "id": "textbook-5",
+      "description": "Cover of a computer science textbook",
+      "imageUrl": "https://picsum.photos/seed/csbook/300/400",
+      "imageHint": "book cover"
+    }
+  ]
+}

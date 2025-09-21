@@ -1,0 +1,45 @@
+
+{
+  "listings": [
+    {
+      "id": "listing-1",
+      "textbookIsbn": "9780134670949",
+      "sellerName": "Alex Smith",
+      "price": 75,
+      "condition": "Used - Like New",
+      "contactInfo": "alex.smith@purdue.edu",
+      "notes": "No highlighting or marks. Still has the new book smell!",
+      "createdAt": 1723482400000
+    },
+    {
+      "id": "listing-2",
+      "textbookIsbn": "9781119059091",
+      "sellerName": "Jane Doe",
+      "price": 45.5,
+      "condition": "Used - Good",
+      "contactInfo": "jane.d@purdue.edu",
+      "notes": "Some highlighting in the first few chapters.",
+      "createdAt": 1723396000000
+    },
+    {
+      "id": "listing-3",
+      "textbookIsbn": "9780132145100",
+      "sellerName": "Michael Chen",
+      "price": 95,
+      "condition": "Used - Like New",
+      "contactInfo": "chen123@purdue.edu",
+      "notes": "Barely used, access code is untouched.",
+      "createdAt": 1723588800000
+    },
+    {
+      "id": "listing-4-extra",
+      "textbookIsbn": "9780321982384",
+      "sellerName": "Emily White",
+      "price": 60,
+      "condition": "Used - Good",
+      "contactInfo": "white.e@purdue.edu",
+      "notes": "Clean pages, solid condition.",
+      "createdAt": 1723309600000
+    }
+  ]
+}
